@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:scaleType="fitCenter"
+    android:fitsSystemWindows="false"
+    >
+    <Toolbar
+    android:id="@+id/toolbar"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+        android:background="@color/navy_blue"
+        
+        />
+
+    
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_launcher"
+        android:layout_centerVertical="true"
+        />
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Lazerwave"
+        android:textSize="20sp" 
+        android:layout_marginTop="16dp"
+        android:textColor="@color/navy_blue"
+        android:textStyle="bold"
+        />
+
+    <Button
+        android:id="@+id/btn_get_started"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get Started" 
+        android:layout_marginTop="24dp"
+        android:padding="14dp"
+        android:textColor="#FFFFFF"
+        android:background="@color/navy_blue"
+        />
+
+</LinearLayout>

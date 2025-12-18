@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:scaleType="fitCenter"
+    android:fitsSystemWindows="false">
+    
+     <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Add money"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+    
+     <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        >
+    
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    >     
+        
+        
+    <LinearLayout
+     android:id="@+id/nav_tab_1"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"    
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" 
+    android:background="@null"       
+          >  
+        <ImageView
+     android:id="@+id/bank_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/bank_logo" 
+   android:background="@null"           
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Bank Transfer"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+    android:background="@null"        
+/>      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Add money via mobile or internet banking"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp" 
+/>          
+        
+    </LinearLayout>
+    
+    <View 
+    android:layout_width="match_parent"
+    android:layout_height="1dp"
+    android:background="@color/light_white"  
+        
+     />  
+    
+    <LinearLayout
+     android:id="@+id/nav_tab_2"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@null"
+      android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"    
+        >
+        <TextView
+         android:layout_width="wrap_content"   
+         android:layout_height="wrap_content"
+         android:text="Lazerwave Account Number"  
+          android:textSize="15sp"
+          android:background="@null" 
+            />
+                <TextView
+          android:id="@+id/Acct_No"          
+         android:layout_width="wrap_content"   
+         android:layout_height="wrap_content"
+          android:textSize="30sp"
+          android:textStyle="bold"  
+        android:background="@null"                   
+            />
+        
+         <LinearLayout
+     android:id="@+id/nav_tab_3"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+     android:layout_gravity="center" 
+    android:background="@null"            
+             >
+             
+             <Button 
+    android:id="@+id/cp_btn"             
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"  
+    android:text="Copy Number"
+    android:background="@drawable/rounded_button"   
+    android:textColor="@color/white_stain"   
+    android:layout_gravity="center" 
+    android:layout_marginRight="5dp"  
+    android:textSize="13sp"  
+    android:padding="5dp"                  
+                 />
+                          <Button 
+    android:id="@+id/share_btn"                          
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:text="Share Details"
+     android:layout_weight="1"                           
+    android:background="@drawable/rounded_button"   
+    android:textColor="@color/white_stain"   
+    android:layout_gravity="center" 
+    android:layout_marginRight="5dp" 
+    android:textSize="13sp"   
+    android:padding="5dp"                              
+                 />
+         </LinearLayout>
+    </LinearLayout>
+    
+    
+     <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+     android:layout_gravity="center" 
+     android:layout_marginTop="15dp" 
+     android:layout_marginBottom="10dp" 
+     android:background="@null"        
+             >
+         <View
+    android:layout_width="0dp"
+    android:layout_height="3dp"
+     android:layout_weight="1"
+     android:background="@color/light_white"
+/>          
+         <TextView
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:text="OR"
+       android:layout_marginTop="-3dp"       
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp" 
+       android:background="@null"            
+/>    
+              <View
+    android:layout_width="0dp"
+    android:layout_height="3dp"
+    android:layout_weight="1"                  
+     android:background="@color/light_white" 
+/>              
+     </LinearLayout>
+    
+    
+    <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="1dp"
+/>        
+    
+         <LinearLayout
+     android:id="@+id/nav_tab_4"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp" 
+    android:layout_marginTop="8dp"  
+    android:layout_marginBottom="8dp"           
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" >  
+        <ImageView
+     android:id="@+id/moneyReauest_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/people"   
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Money Request"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+/>      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Send money request to family and friends"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp" 
+      
+/>          
+        
+    </LinearLayout> 
+    
+    <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="1dp"
+/>       
+    
+       <LinearLayout
+     android:id="@+id/nav_tab_5"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp" 
+    android:layout_marginTop="8dp"  
+    android:layout_marginBottom="8dp"           
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" >  
+        <ImageView
+     android:id="@+id/card_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/credit_card"   
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Top-up with card/account"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+/>      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Add money directly from you bank card or account"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp"
+/>          
+        
+    </LinearLayout> 
+    
+    
+    <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="1dp"
+/>       
+    <LinearLayout
+     android:id="@+id/nav_tab_6"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp" 
+    android:layout_marginTop="8dp"  
+    android:layout_marginBottom="8dp"           
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" >  
+        <ImageView
+     android:id="@+id/cash_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/cash_logo"   
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Cash Deposit"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+    />      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Fund your account with nearby marchants"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp" 
+    />          
+        
+    </LinearLayout> 
+  
+   <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="1dp"
+/>        
+    
+    <LinearLayout
+     android:id="@+id/nav_tab_7"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp" 
+    android:layout_marginTop="8dp"  
+    android:layout_marginBottom="8dp"           
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" >  
+        <ImageView
+     android:id="@+id/qr_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/qr_logo"   
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Scan my QR Code"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+/>      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Show QR code to any Lazerwave user,Marchant or POS"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp"  
+    />          
+        
+    </LinearLayout> 
+    
+    <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="1dp"
+/>       
+    
+      <LinearLayout
+     android:id="@+id/nav_tab_8"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"   
+    android:elevation="10dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp" 
+    android:layout_marginTop="8dp"  
+    android:layout_marginBottom="8dp"           
+        >
+        <LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" >  
+        <ImageView
+     android:id="@+id/link_image"        
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/add_link"   
+/>          
+        <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"        
+    android:text="Create Payment Link"  
+    android:textSize="15sp"
+    android:textStyle="bold"
+/>      
+        </LinearLayout>
+        
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Create or view existing payment link,share with business and online community for seamless payment"  
+    android:textSize="15sp"
+    android:layout_marginLeft="60dp"  
+    android:layout_marginTop="-30dp"  
+    />          
+        
+    </LinearLayout> 
+    
+    <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>       
+    
+      
+        </LinearLayout>
+ </ScrollView>      
+        
+    
+    
+    
+</LinearLayout>

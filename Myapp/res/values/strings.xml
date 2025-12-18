@@ -1,0 +1,231 @@
+<resources>
+    <string name="app_name">Lazerwave</string>
+   <string-array name="country">
+        <item>Nigeria</item>
+        <item>Ghana</item>
+        <item>South Africa</item>
+        <item>Kenya</item>
+        <item>France</item>
+    </string-array>
+   <string-array name="bank_names">
+    <item>Lazerwave</item>
+    <item>Opay</item>
+    <item>Kuda</item>
+    <item>Paga</item>
+    <item>Moniepoint</item> 
+    <item>PalmPay</item>     
+    <item>Unity Bank</item>
+    <item>First Bank</item>
+    <item>First City Monument Bank(Fcmb)</item>
+    <item>Guarantee Trust Bank(Gtb)</item>
+    <item>Zenith Bank</item>
+    <item>United Bank of Africa(UBA)</item>
+    <item>Sterling Bank</item>
+     <item>Access Bank</item>
+    <item>Union Bank</item>
+    <item>Standard Chartered</item>
+    <item>Fidelity Bank</item>
+     <item>Wema Bank</item>
+<item>EcoBank</item>
+<item>Heritage Bank</item>
+<item>Stanbic IBTC Bank</item>
+<item>Citibank Nigeria</item>
+<item>Keystone Bank</item>
+<item>Polaris Bank</item>
+<item>Jaiz Bank</item>
+<item>Suntrust Bank</item>
+<item>Globus Bank</item>
+<item>Titan Trust Bank</item>
+<item>Parallex Bank</item>
+<item>Rubies Bank</item>
+<item>Hope PSbank</item>
+<item>Ab Microfinance bank</item>
+<item>Accion Microfinance Bank</item>
+<item>Mainstreet Microfinance bank</item>
+  
+    </string-array>
+
+    <string-array name="bank_logos">
+<item>ic_launcher</item>
+<item>opay_logo</item>
+<item>kuda_logo</item>
+<item>paga_logo</item>
+<item>moniepoint_logo</item>
+<item>palmpay_logo</item>
+<item>unity_bank_logo</item>
+<item>first_bank_logo</item>
+<item>fcmb_logo</item>
+<item>gtb_logo</item>
+<item>zenith_bank_logo</item>
+<item>uba_logo</item>
+<item>sterling_bank_logo</item>
+<item>access_bank_logo</item>
+<item>union_bank_logo</item>
+<item>standard_chartered_logo</item>
+<item>fidelity_bank_logo</item>
+<item>wema_bank_logo</item>
+<item>ecobank_logo</item>
+<item>heritage_bank_logo</item>
+<item>stanbic_ibtc_logo</item>
+<item>citibank_nga_logo</item>
+<item>keystone_bank_logo</item>
+<item>polaris_bank_logo</item>
+<item>jaiz_bank_logo</item>
+<item>suntrust_bank_logo</item>
+<item>globus_bank_logo</item>
+<item>titan_trust_bank_logo</item>
+<item>parallex_bank_logo</item>
+<item>rubies_bank_logo</item>
+<item>hope_psbank_logo</item>
+<item>ab_microfinance_bank_logo</item>
+<item>accion_microfinance_bank_logo</item>
+<item>mainstreet_microfinance_bank_logo</item>
+     </string-array>
+<string-array name="bank_codes">
+     <item>19998080</item><!-- Lazerwave -->
+    <item>100004</item> <!-- Opay -->
+    <item>090267</item> <!-- Kuda -->
+    <item>100002</item> <!-- Paga -->
+    <item>090405</item> <!-- Moniepoint -->
+    <item>100033</item> <!-- PalmPay -->
+    <item>000011</item> <!-- Unity Bank -->
+    <item>000016</item> <!-- First Bank -->
+    <item>000003</item> <!-- First City Monument Bank(Fcmb) -->
+    <item>000013</item> <!-- Guarantee Trust Bank(Gtb) -->
+    <item>000015</item> <!-- Zenith Bank -->
+    <item>000004</item> <!-- United Bank of Africa(UBA) -->
+    <item>000001</item> <!-- Sterling Bank -->
+    <item>000014</item> <!-- Access Bank -->
+    <item>000018</item> <!-- Union Bank -->
+    <item>000021</item> <!-- Standard Chartered -->
+    <item>000007</item> <!-- Fidelity Bank -->
+    <item>000017</item> <!-- Wema Bank -->
+    <item>000010</item> <!-- EcoBank -->
+    <item>000020</item> <!-- Heritage Bank -->
+    <item>000012</item> <!-- Stanbic IBTC Bank -->
+    <item>000009</item> <!-- Citibank Nigeria -->
+    <item>000002</item> <!-- Keystone Bank -->
+    <item>000008</item> <!-- Polaris Bank -->
+    <item>000006</item> <!-- Jaiz Bank -->
+    <item>000022</item> <!-- Suntrust Bank -->
+    <item>000027</item> <!-- Globus Bank -->
+    <item>000025</item> <!-- Titan Trust Bank -->
+    <item>000030</item> <!-- Parallex Bank -->
+    <item>090175</item> <!-- Rubies Bank -->
+    <item>120002</item> <!-- Hope PSbank -->
+    <item>090133</item> <!-- Ab Microfinance bank -->
+    <item>090266</item> <!-- Accion Microfinance Bank -->
+    <item>090171</item> <!-- Mainstreet Microfinance bank -->
+</string-array>
+
+     
+     
+     
+     <string-array name="Duration">
+        <item>All</item>
+        <item>Today</item>
+        <item>This Week</item>
+        <item>This Month</item>
+        <item>This Year</item>
+    </string-array>
+   <string-array name="Transaction_type">
+       <item>All</item>
+        <item>Transfer</item>
+        <item>Airtime Purchase</item>
+        <item>Data Purchase</item>
+        <item>Payment Link</item>
+        <item>Top Up</item>
+        <item>Others</item>
+    </string-array>
+   <string-array name="Transaction_status">
+       <item>All</item>
+        <item>Successful</item>
+        <item>Pending</item>
+        <item>Failed</item>
+    </string-array>
+   
+   <string-array name="Remark">
+       <item>Bills</item>
+        <item>Electricity</item>
+        <item>Feeding</item>
+        <item>House rent</item>
+       <item>School fee</item>
+      <item>Pockect money</item>
+      <item>Shopping</item>   
+      <item>Monthly fee</item>
+      <item>Loan Repayment</item> 
+      <item>Tithe and Offering</item>
+     <item>Enjoyment</item>  
+     <item>Allowance</item>      
+    </string-array>
+   
+   <string-array name="Occupation">
+       <item>Student</item>
+        <item>Employed</item>
+        <item>Self Employed</item>
+        <item>Retired</item>
+       <item>Unemployed</item>
+   </string-array>
+  <string-array name="electricity">
+       <item>AEDC</item>
+        <item>EEDC</item>
+        <item>JEDC</item>
+        <item>Ikeja Electric</item>
+       <item>Kano Electric</item>
+   </string-array>
+       <string-array name="electric_type">
+       <item>Postpaid</item>
+      <item>Prepaid</item>     
+   </string-array>         
+    <string-array name="tv_provider">
+       <item>DSTV</item>
+        <item>GOTV</item>
+        <item>FREETV</item>
+        <item>STARTIMES</item>
+   </string-array>  
+   
+   
+   <string-array name="state">
+    <item></item>  
+    <item>Abia</item>
+    <item>Adamawa</item>
+    <item>Akwa Ibom</item>
+    <item>Anambra</item>
+    <item>Bauchi</item>
+    <item>Bayelsa</item>
+    <item>Benue</item>
+    <item>Borno</item>
+    <item>Cross River</item>
+    <item>Delta</item>
+    <item>Ebonyi</item>
+    <item>Edo</item>
+    <item>Ekiti</item>
+    <item>Enugu</item>
+    <item>Gombe</item>
+    <item>Imo</item>
+    <item>Jigawa</item>
+    <item>Kaduna</item>
+    <item>Kano</item>
+    <item>Katsina</item>
+    <item>Kebbi</item>
+    <item>Kogi</item>
+    <item>Kwara</item>
+    <item>Lagos</item>
+    <item>Nasarawa</item>
+    <item>Niger</item>
+    <item>Ogun</item>
+    <item>Ondo</item>
+    <item>Osun</item>
+    <item>Oyo</item>
+    <item>Plateau</item>
+    <item>Rivers</item>
+    <item>Sokoto</item>
+    <item>Taraba</item>
+    <item>Yobe</item>
+    <item>Zamfara</item>
+    <item>FCT</item>   
+</string-array>
+
+   
+   
+</resources>

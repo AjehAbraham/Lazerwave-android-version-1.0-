@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+          >
+       <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Money Request"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold" 
+                 
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>   
+  
+  
+  
+     <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textStyle="bold"
+    android:textSize="18sp"
+    android:text="Request Money"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginBottom="15dp"    
+    android:layout_gravity="center" 
+    android:gravity="center"          
+    />
+  
+       
+<ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:id="@+id/MasterLayout"  
+        >
+    
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    >
+<TextView
+    android:id="@+id/error_message" 
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textColor="@color/rgb_red"
+    android:textSize="15sp"
+    android:visibility="gone"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginBottom="5dp"
+    />
+      
+      
+          <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:id="@+id/FormLayout"  
+    android:visibility="gone"                
+    >
+  <ImageView
+    android:id="@+id/closeResult"         
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:layout_gravity="right" 
+    android:gravity="right"  
+    android:layout_marginRight="8dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"    
+    android:src="@drawable/close_black"
+    />        
+            
+            
+         <ImageView
+    android:id="@+id/userImage"         
+    android:layout_width="100dp"
+    android:layout_height="100dp"
+    android:layout_gravity="center" 
+    android:gravity="center"           
+    android:src="@drawable/ic_launcher"
+    />
+   <TextView
+    android:id="@+id/full_name"  
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textStyle="bold"
+    android:textSize="18sp"
+    android:layout_gravity="center" 
+    android:gravity="center"      
+    />
+            
+  <LinearLayout
+            android:id="@+id/usernameLayout"        
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp" 
+            android:layout_marginLeft="5dp" 
+            android:layout_marginRight="5dp"          
+            android:elevation="15dp" 
+            android:padding="10dp"
+             >
+          <TextView
+                android:id="@+id/usernameText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textStyle="bold"                    
+                 android:gravity="left"
+                android:layout_gravity="left"
+                android:layout_marginLeft="5dp"
+               />             
+            
+  </LinearLayout>
+            
+   <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textStyle="bold"
+    android:textSize="15sp"
+    android:text="Amount"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginTop="10dp"       
+    />         
+            
+   <EditText
+    android:id="@+id/Amount"     
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="15sp"
+    android:inputType="number"  
+    android:digits="0123456789" 
+    android:maxLength="10"  
+    android:hint="₦10 - ₦1,000,000"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:layout_marginTop="5dp" 
+    android:layout_marginBottom="5dp" 
+    android:padding="10dp"    
+    android:background="@drawable/edit_text"           
+    />       
+  <Button
+    android:id="@+id/submit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textColor="@color/white_stain"
+    android:textSize="15sp"
+    android:text="Request"  
+    android:layout_gravity="center" 
+    android:gravity="center"  
+    android:layout_marginTop="10dp"
+    android:layout_marginLeft="5dp" 
+    android:layout_marginRight="5dp"         
+    android:background="@color/navy_blue"           
+    />
+   </LinearLayout>
+      
+      
+      <LinearLayout
+    android:id="@+id/SearchForm"       
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"    
+    android:textStyle="bold"     
+        >
+      
+        <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textStyle="bold"
+    android:textSize="15sp"
+    android:text="Username"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginTop="10dp"       
+    />   
+         <EditText
+    android:id="@+id/userName"        
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="15sp"
+    android:hint="Username or Account number"  
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:layout_marginTop="5dp" 
+    android:layout_marginBottom="5dp" 
+    android:padding="10dp"           
+    android:background="@drawable/edit_text"           
+    />
+      </LinearLayout>    
+        
+      
+    </LinearLayout>
+ </ScrollView>      
+      
+      
+ </LinearLayout>

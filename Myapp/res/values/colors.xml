@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_blue">#02133C</color>
+    <color name="light_navy_blue">#032B5F</color>
+   <color name="lighter_navy_blue">#E502133C</color>
+    <color name="rgb_red">#FF0000</color>
+    <color name="rgb_green">#008000</color>
+    <color name="rgb_blue">#0000FF</color>
+    <color name="home_page">#001E50</color>
+    <color name="light_white">#F5F5F5</color>
+    <color name="white_stain">#FFFFFF</color>
+    <color name="orange">#FFA500</color>
+     <color name="black">#000000</color>
+     <color name="light_black">#333333</color>
+    <color name="transparent">#66FFFFFF</color>
+     <color name="grey">#808080</color>
+     <color name="copper">#B87333</color>
+     <color name="gold">#FFD700</color>
+     <color name="light_grey">#666666</color>
+    <color name="lighter_grey">#C0C0C0</color>
+    <color name="tomato">#FF4444</color>
+    <color name="dark_pink">#C51077</color>
+    <color name="dodger_blue">#1E90FF</color>
+    
+    
+</resources>

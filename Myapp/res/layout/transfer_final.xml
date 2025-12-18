@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/AllLayoutLinearLayout"
+  >
+  
+   
+  <LinearLayout
+    android:id="@+id/keypad_linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:visibility="gone"
+    >
+  </LinearLayout>  
+  <include layout="@layout/checkout" />
+  <include layout="@layout/loader_main"/>
+  
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Transfer to bank"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+      
+  <TextView 
+    android:id="@+id/error_message"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:visibility="gone"
+    android:textSize="15sp"
+    android:textColor="@color/rgb_red"
+    android:gravity="center"
+    android:layout_gravity="center"
+/>  
+  
+ 
+  
+  
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"> 
+        <LinearLayout
+     android:id="@+id/parentLayout"     
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="20dp"      
+            >
+            
+            <TextView
+                android:id="@+id/LnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginLeft="5dp"
+                 android:text="Transfer Details"
+                android:layout_marginTop="12dp"
+                android:gravity="left" />
+          
+            <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="10dp"
+    android:padding="10dp"              
+            >  
+      <ImageView 
+           android:id="@+id/mainImage"
+           android:layout_width="70dp"
+           android:layout_height="70dp"
+          android:layout_marginLeft="3dp" 
+          android:gravity="left"
+          android:src="@drawable/ic_launcher"        
+         />
+                    
+            <TextView
+                android:id="@+id/Acct_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:layout_gravity="right" 
+                android:gravity="right"
+                android:layout_weight="1"
+                android:layout_marginTop="20dp"  
+                android:layout_marginLeft="5dp"  
+                />
+ 
+            </LinearLayout>      
+            <TextView
+                android:id="@+id/BankName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                 android:text=""
+                android:layout_gravity="left"
+               android:gravity="left"
+                android:textStyle="bold"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginBottom="5dp"       
+                />         
+         <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Amount"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="0dp"
+                android:gravity="left" />
+           
+       <EditText 
+        android:id="@+id/amount_input" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number|textNoSuggestions"
+        android:digits="0123456789"
+        android:hint ="₦50 and above"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:padding="10dp"
+        android:textSize="15sp"
+        android:background="@drawable/edit_text"
+        />
+          <TextView
+                android:id="@+id/remark_tex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Remark(Optional)"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="12dp"
+                android:gravity="left" />
+               
+          <EditText 
+        android:id="@+id/remark" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text|textNoSuggestions"
+        android:hint="Remark(Fees,rent,loan)"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:padding="10dp"
+        android:textSize="15sp"
+        android:maxLength="50"     
+        android:background="@drawable/edit_text"
+        />
+      <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+    >      
+
+        <ListView
+    android:id="@+id/listView"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_marginTop="1dp"
+    android:entries="@array/Remark"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:padding="0dp"
+    android:elevation="20dp"         
+      
+/>
+
+      </LinearLayout>
+          
+         <RadioGroup
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:id="@+id/radioGroup"
+    android:layout_marginTop="25dp"       >
+       
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:text="₦500"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="₦1,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="₦2,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <RadioButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="₦5,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:elevation="20dp"
+            android:background="@drawable/radio_button_background" />
+
+     </RadioGroup>
+  
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:id="@+id/radioGroup2"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="18dp"
+      >
+
+        <RadioButton
+            android:layout_width="90dp"
+            android:layout_height="50dp"
+            android:button="@null"
+            android:text="₦10,000"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <RadioButton
+            android:layout_width="90dp"
+            android:layout_height="50dp"
+            android:text="₦20,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <!--RadioButton
+            android:layout_width="90dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="₦25,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" />
+
+        <RadioButton
+            android:layout_width="90dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="₦50,000"
+            android:button="@null"
+            android:padding="15dp"
+            android:gravity="center"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/radio_button_background" /-->
+
+</RadioGroup>
+      
+          
+          
+      <LinearLayout
+      android:id="@+id/beneficaryLayout"    
+      android:layout_width="match_parent"                  
+      android:layout_height="wrap_content" 
+      android:orientation="horizontal"
+      android:layout_marginTop="6dp"
+      android:layout_marginBottom="6dp"   
+      android:background="@null"
+      android:visibility="gone"   
+      >
+  
+<TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:text="Save as Beneficiary"        
+       android:textSize="15sp"
+       android:layout_weight="6"              
+       android:layout_marginLeft="5dp"
+        android:textStyle="bold"
+       android:gravity="left"              
+/>
+     <Switch
+      android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="2"   
+       android:gravity="right"
+       android:layout_marginRight="5dp"
+       android:textOff=""
+       android:textOn=""
+       android:track="@drawable/track_selector"
+       android:thumb="@drawable/thumb"
+          />
+   </LinearLayout>        
+          
+            <Button
+                android:id="@+id/verify_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Procceed"
+                android:layout_marginTop="10dp"
+                android:textSize="12sp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:background="@color/navy_blue"
+                />
+            
+        </LinearLayout>
+    </ScrollView>
+
+
+  
+</LinearLayout>

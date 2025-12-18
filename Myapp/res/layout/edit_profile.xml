@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/AllLayoutLinearLayout"
+     >
+    
+    
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Edit profile"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold" 
+                 
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+      
+    
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"
+        android:fillViewport="true"> 
+        
+        
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"     
+            >
+<TextView
+                android:id="@+id/StateTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="State"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+            <EditText 
+        android:id="@+id/state" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        android:inputType="text"
+        android:hint="your address"         
+        />    
+          
+            
+            
+           <TextView
+                android:id="@+id/FnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Address"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+            <EditText 
+        android:id="@+id/Addr" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        android:inputType="text"
+        android:hint="your address"         
+        />
+          
+          <TextView
+                android:id="@+id/FnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Next of kin"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+            <EditText 
+        android:id="@+id/kin" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        android:inputType="text"
+         android:hint="your next of kin full name"         
+        />         
+          <TextView
+                android:id="@+id/KinRelation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Relationship with Next of kin"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+            <EditText 
+        android:id="@+id/relation_kin" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        android:inputType="text"
+         android:hint="your next of kin full name"         
+        />       
+          
+            
+            <TextView
+                android:id="@+id/FnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Occupation(employed,student,retired,unemployed,self employed"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+            <EditText 
+        android:id="@+id/Occupation" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        android:inputType="text"
+        android:maxLength="15"
+         android:hint="Occupation"         
+        /> 
+      <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+    >      
+
+        <ListView
+    android:id="@+id/listView"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_marginTop="1dp"
+    android:entries="@array/Remark"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:padding="0dp"
+    android:elevation="20dp"       
+      
+/>
+
+      </LinearLayout>          
+            
+                  <Button
+                android:id="@+id/submit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save changes"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:textSize="12sp"
+                android:background="@color/navy_blue" />
+      
+            
+        </LinearLayout>
+    </ScrollView>
+  <include layout="@layout/loader_main" />
+    
+</LinearLayout>

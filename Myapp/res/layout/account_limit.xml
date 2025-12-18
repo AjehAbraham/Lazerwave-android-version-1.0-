@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    
+    
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Account limit"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"          
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+      
+    
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"
+        android:fillViewport="true"> 
+        
+        
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"     
+            >
+          
+          <LinearLayout
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_marginLeft="5dp"
+         android:layout_marginRight="5dp"
+         android:orientation="vertical"     
+         android:padding="10dp" 
+         android:elevation="10dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginBottom="10dp"
+         android:background="@drawable/card_gradient"   
+           >
+                    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"  
+        android:layout_marginBottom="50dp"   
+        android:background="@null"                 
+            >
+            <ImageView
+          android:id="@+id/tier_1"    
+          android:layout_width="70dp"
+         android:layout_height="70dp"
+         android:src="@drawable/verified_black"
+         android:layout_marginLeft="5dp" 
+         android:layout_marginTop="-5dp"
+         android:background="@null"               
+              />
+              <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="5"   
+       android:text="Tier 1 verified"   
+       android:textColor="@color/rgb_green"                
+       android:textSize="18sp"
+       android:layout_marginLeft="3dp"
+       android:textStyle="bold" 
+       android:background="@null"                     
+/>                
+                    </LinearLayout>
+                     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily transfer ₦10,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null"                  
+/>   
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily widthdrawal ₦10,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null" 
+/>   
+    <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Maximum balance ₦50,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null" 
+/>                              
+            
+          </LinearLayout>            
+            
+               <LinearLayout
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_marginLeft="5dp"
+         android:layout_marginRight="5dp"
+         android:orientation="vertical"     
+         android:padding="10dp" 
+         android:elevation="10dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginBottom="10dp"
+         android:background="@drawable/card_gradient"   
+           >
+                    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"  
+        android:layout_marginBottom="50dp" 
+        android:background="@null"                       
+            >
+            <ImageView
+          android:id="@+id/tier_2"    
+          android:layout_width="70dp"
+         android:layout_height="70dp"
+         android:src="@drawable/verified_black"
+         android:layout_marginLeft="5dp" 
+         android:layout_marginTop="-5dp"
+        android:background="@null"               
+              />
+              <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="5"   
+       android:text="Tier 2 pending"   
+       android:textColor="@color/gold"                
+       android:textSize="18sp"
+       android:layout_marginLeft="3dp"
+       android:textStyle="bold"
+       android:background="@null"                 
+/>                
+                    </LinearLayout>
+                     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily transfer ₦300,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null"                  
+/>   
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily widthdrawal ₦300,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+        android:background="@null" 
+/>   
+    <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Maximum balance ₦500,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null" 
+/>                              
+            
+          </LinearLayout>            
+          
+   <LinearLayout
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_marginLeft="5dp"
+         android:layout_marginRight="5dp"
+         android:orientation="vertical"     
+         android:padding="10dp" 
+         android:elevation="10dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginBottom="10dp"
+         android:background="@drawable/card_gradient"   
+           >
+                    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"  
+        android:layout_marginBottom="50dp"
+        android:background="@null"                       
+            >
+            <ImageView
+          android:id="@+id/tier_3"    
+          android:layout_width="70dp"
+         android:layout_height="70dp"
+         android:src="@drawable/verified_black"
+         android:layout_marginLeft="5dp" 
+         android:layout_marginTop="-5dp" 
+         android:background="@null"              
+              />
+              <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="5"   
+       android:text="Tier 3 ugrade"   
+       android:textColor="@color/rgb_red"                
+       android:textSize="18sp"
+       android:layout_marginLeft="3dp"
+       android:textStyle="bold" 
+       android:background="@null"                 
+/>                
+                    </LinearLayout>
+                     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily transfer ₦5,000,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null"                   
+/>   
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily widthdrawal ₦3,000,000"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null" 
+/>   
+    <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Maximum balance: Unlimited"   
+       android:textColor="@color/white_stain"                
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:background="@null" 
+/>                              
+            
+          </LinearLayout>
+            
+        </LinearLayout>
+    </ScrollView>
+              <TextView
+                android:id="@+id/verify"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Upgrage to Tier 2"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="8dp"
+                 android:layout_marginLeft="20dp"
+                 android:layout_marginRight="20dp"
+                android:gravity="center"
+                android:textColor="@color/gold"
+                android:padding="10dp"
+                android:background="@drawable/rounded_container"
+            />   
+    
+</LinearLayout>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white_stain"
+    >
+    
+    
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Block Account"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold" 
+       android:textColor="@color/black"          
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+      
+    
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"
+        android:fillViewport="true"> 
+        
+        
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"     
+            >
+            
+          
+        <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Why did you want to block your account?"        
+       android:textSize="15sp"
+       android:gravity="center"   
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold" 
+       android:textColor="@color/black"          
+/>  
+          
+          
+          
+      <RadioGroup
+        android:id="@+id/radio_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="30dp"
+        >
+
+      <RadioButton
+           android:id="@+id/check_1"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:button="@null" 
+           android:text="Un-Authorizse activity in account"
+           android:textColor="@color/black"
+           android:padding="15dp" 
+           android:layout_marginLeft="5dp"
+           android:layout_marginRight="5dp"
+           android:layout_marginTop="10dp"
+           android:layout_marginBottom="10dp"
+           android:background="@drawable/radio_theme_selector"            
+ />          
+        
+        <RadioButton
+          android:id="@+id/check_2"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+            android:text="Account has been Compromised" 
+           android:textColor="@color/black"
+           android:button="@null"   
+           android:padding="15dp"
+           android:layout_marginLeft="5dp"
+           android:layout_marginRight="5dp" 
+           android:layout_marginTop="10dp"
+           android:layout_marginBottom="10dp"
+           android:background="@drawable/radio_theme_selector"            
+ />      
+      <RadioButton
+           android:id="@+id/check_3"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="Others" 
+           android:textColor="@color/black"
+           android:button="@null"   
+           android:padding="15dp"
+           android:layout_marginLeft="5dp"
+           android:layout_marginRight="5dp" 
+           android:layout_marginTop="10dp"
+           android:layout_marginBottom="10dp"
+           android:background="@drawable/radio_theme_selector"            
+ />
+   
+    </RadioGroup>
+          
+          <EditText 
+        android:id="@+id/others" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/navy_blue"
+        android:inputType="textMultiLine"     
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text_background"
+        android:enabled="false"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:hint="Please enter your reason"  
+        android:lines="5" 
+        android:visibility="gone"    
+        android:gravity="top"            
+        />      
+          
+               
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Please note:When you block your account you will be unable to access it unless you unblock it,this also may include you been unable to login."
+       android:textSize="12sp"
+       android:elevation="10dp"
+       android:padding="10dp"
+       android:textColor="@color/black"  
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp" 
+       android:layout_marginTop="5dp"
+       android:layout_marginBottom="5dp"  
+       android:background="@color/white_stain"
+/>             
+                 
+          
+    
+                   <Button
+                android:id="@+id/logOut_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Block"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:textSize="18sp"
+                android:background="@color/navy_blue" />
+ 
+          
+          
+        </LinearLayout>
+    </ScrollView>
+  
+  
+</LinearLayout>

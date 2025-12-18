@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+  
+  <LinearLayout
+    android:id="@+id/action"  
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:visibility="gone"      
+    >
+  <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text=" Are you sure you want to delete this card?"
+    android:textSize="16sp"
+    android:gravity="center"
+    android:layout_marginTop="12dp"                 
+                    
+                
+            />
+    
+    <Button 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Yes,delete card"  
+    android:background="@color/rgb_red"  
+    android:layout_marginLeft="5dp"   
+    android:layout_marginRight="5dp"
+    android:layout_marginBottom="10dp"  
+    android:layout_marginTop="10dp"        
+      />
+    <Button 
+    android:id="@+id/cancel_action"    
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="No,cancel action"  
+    android:background="@color/navy_blue"  
+    android:layout_marginLeft="5dp"   
+    android:layout_marginRight="5dp"      
+      />
+  </LinearLayout>
+    
+    
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="MyCard"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>
+             <TextView
+    android:id="@+id/error_message"           
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="16sp"  
+    android:gravity="center"
+  />
+      <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"> 
+        <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="5dp"
+            >
+              <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="5dp"
+    android:id="@+id/parentLayout"          
+            >
+              </LinearLayout>                
+          
+            
+
+          </LinearLayout>   
+        </ScrollView>
+  
+  <LinearLayout
+    android:id="@+id/add_card"   
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"     
+    android:elevation="5dp"
+    android:layout_marginTop="5dp"  
+    android:layout_marginLeft="5dp"  
+    android:layout_marginRight="5dp" 
+    android:layout_marginBottom="5dp"     
+    >
+                <ImageView
+     android:id="@+id/add_logo"             
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"        
+    android:src="@drawable/add_logo"
+    android:layout_marginLeft="1dp"
+    android:gravity="right"                  
+              />
+              <TextView
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="2"        
+    android:text=" Add card"
+    android:textSize="16sp"
+    android:gravity="left"
+                
+            />
+  </LinearLayout>
+  
+  
+  
+<View 
+android:layout_width="match_parent"
+android:layout_height="3dp"    
+android:background="@color/navy_blue"   />                                          
+<include layout="@layout/nav_bar" />
+                       
+        
+    
+</LinearLayout>
+        

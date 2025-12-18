@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+     >
+
+        
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="MyProfile"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>        
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/AllLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+ >
+          
+                  <ImageView 
+                android:id="@+id/more"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/dashboard_profile"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginRight="15dp"  
+                android:gravity="left"    
+                 />     
+            
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+            
+            <ImageView 
+                android:id="@+id/profileIcon"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/icon_profile"
+                android:layout_gravity="center"
+                android:background="@drawable/profile_circle_image"    
+              /> 
+        </LinearLayout>
+
+          
+    <LinearLayout
+            android:id="@+id/usernameLayout"        
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp" 
+            android:layout_marginLeft="5dp" 
+            android:layout_marginRight="5dp"          
+            android:elevation="15dp" 
+            android:padding="10dp"
+             >
+          <TextView
+                android:id="@+id/usernameText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Username"
+                android:textStyle="bold"                    
+                 android:gravity="left"
+                
+                android:layout_gravity="left"
+                android:layout_marginRight="0dp"
+               />          
+         <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+>         
+          <TextView
+                android:id="@+id/username"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text=""
+                 android:gravity="left"
+                
+                android:layout_gravity="left"
+                android:layout_weight="0.8" 
+                android:layout_marginRight="-20dp"
+               /> 
+                                <ImageView 
+                android:id="@+id/cp_username"
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:src="@drawable/copy_logo"
+                android:gravity="right"
+                android:layout_gravity="right"
+                android:layout_marginRight="5dp"
+                android:layout_weight="0.1"                    
+                                  
+                  /> 
+                  </LinearLayout>  
+          
+        </LinearLayout>      
+          
+          
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp" 
+            android:layout_marginLeft="5dp" 
+            android:layout_marginRight="5dp" 
+            android:elevation="15dp" 
+            android:padding="10dp"
+                              
+            >
+                                 <TextView
+                android:id="@+id/AcctNumberText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Account Number"
+                android:textStyle="bold"                    
+                 android:gravity="left"
+                
+                android:layout_gravity="left"
+                android:layout_marginRight="0dp"
+               />          
+                     <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+>      
+          <TextView
+                android:id="@+id/Acct_no"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text=""
+                 android:gravity="left"
+            
+                android:layout_gravity="left"
+                android:layout_weight="0.8" 
+                android:layout_marginRight="-20dp"
+               /> 
+          <ImageView 
+                android:id="@+id/cp_acct_no"
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:src="@drawable/copy_logo"
+                android:gravity="right"
+                android:layout_gravity="right"
+                android:layout_marginRight="5dp"
+                android:layout_weight="0.1"                    
+                                  
+                  /> 
+                  </LinearLayout>  
+          
+        </LinearLayout>      
+          
+            
+            
+          <TextView
+                android:id="@+id/verify"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Upgrage to Tier 2"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="20dp"
+                 android:layout_marginRight="20dp"
+                android:gravity="center"
+                android:textColor="@color/gold"
+                android:padding="10dp"
+                android:background="@drawable/rounded_container"
+            />     
+          
+          
+          
+          
+             <TextView
+                android:id="@+id/FnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Surname"
+                android:layout_marginTop="12dp"
+                 android:layout_marginLeft="5dp"
+                android:gravity="left" />
+            
+<EditText 
+        android:id="@+id/Surname" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        android:enabled="false"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:text=""
+        />
+            
+            <TextView
+                android:id="@+id/FnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="First name"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="12dp"
+                android:gravity="left" />
+            
+<EditText 
+        android:id="@+id/Fname" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+    android:enabled="false"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:text=""
+    android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />
+            
+             <TextView
+                android:id="@+id/LnameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Last name"
+                 android:layout_marginLeft="5dp"
+                android:layout_marginTop="12dp"
+                android:gravity="left" />
+            
+<EditText 
+        android:id="@+id/Lname" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />
+            
+             <TextView
+                android:id="@+id/GenderTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                 android:text="Gender"
+                 android:layout_marginLeft="5dp"
+                android:layout_marginTop="12dp"
+                android:gravity="left" />
+            <EditText 
+        android:id="@+id/Gender" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />
+   <TextView
+       android:id="@+id/EmailTextView"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:textSize="12sp"
+       android:text="Email"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="12dp"
+       android:gravity="left" />
+            <EditText 
+        android:id="@+id/Email" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />
+          
+          
+    <TextView
+        android:id="@+id/emailStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:text="Verified"
+        android:gravity="right"
+        android:textColor="@color/rgb_green"
+        android:layout_gravity="right"
+        android:layout_marginTop="2dp"
+        android:background="@null"
+        android:drawableLeft="@drawable/verify_black"
+        android:layout_marginRight="5dp" />
+
+    <TextView
+      android:id="@+id/DobTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Date of Birth"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/Dob" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />     
+          
+    <TextView
+      android:id="@+id/CountryTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Country"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/Country" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />  
+          <LinearLayout
+        android:id="@+id/Info_moreForm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"     
+        >            
+       <TextView
+      android:id="@+id/StateOriginTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="State of Origin"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/stateOrigin" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />        
+    <TextView
+      android:id="@+id/LgaTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="LGA"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/LGA" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />           
+    <TextView
+      android:id="@+id/MidianNameTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Mother's name"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/MotherName" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />           
+          
+    <TextView
+      android:id="@+id/KinTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Next of Kin"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/Kin" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />           
+    <TextView
+      android:id="@+id/KinRelationshipTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Next of kin Relationship"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/KinRelationship" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />           
+     <TextView
+      android:id="@+id/OccupationTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12sp"
+      android:text="Occupation"
+      android:layout_marginLeft="5dp"
+      android:layout_marginTop="8dp"
+      android:gravity="left" />
+            <EditText 
+        android:id="@+id/Occupation" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />          
+          </LinearLayout>  
+          
+          <Button
+        android:id="@+id/view_moreBtn"     
+        android:layout_width="wrap_content"  
+        android:layout_height="wrap_content"   
+        android:background="@color/navy_blue"     
+        android:text="View more"
+        android:textSize="15sp"            
+        android:textColor="@color/white_stain" 
+        android:padding="10dp"
+        android:layout_marginLeft="5dp"            
+        android:layout_marginTop="5dp"   
+        android:layout_marginBottom="5dp"            
+/>          
+          <LinearLayout
+        android:id="@+id/moreInfo"    
+        android:layout_width="match_parent"  
+        android:layout_height="wrap_content"  
+        android:orientation="vertical"  
+        android:visibility="gone"              
+            >
+     <TextView
+       android:id="@+id/TelTextView"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:textSize="12sp"
+       android:text="Tel"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="12dp"
+       android:gravity="left" />
+            <EditText 
+        android:id="@+id/Tel" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />  
+     <TextView
+       android:id="@+id/StateTextView"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:textSize="12sp"
+       android:text="State"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="12dp"
+       android:gravity="left" />
+            <EditText 
+        android:id="@+id/State" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />  
+    <TextView
+       android:id="@+id/AddrsTextView"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:textSize="12sp"
+       android:text="Address"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="12dp"
+       android:gravity="left" 
+       android:focusable="true"
+       android:focusableInTouchMode="true"
+/>
+            <EditText 
+        android:id="@+id/Addr" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:text=""
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"       
+        android:enabled="false"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text"
+        />               
+        </LinearLayout>  
+          
+      
+      
+        </LinearLayout>
+
+    </ScrollView>
+     <View 
+android:layout_width="match_parent"
+android:layout_height="3dp"    
+android:background="@color/navy_blue"   /> 
+    <include layout="@layout/nav_bar" />
+</LinearLayout>

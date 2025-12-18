@@ -1,0 +1,35 @@
+<resources>
+    <!-- Base theme -->
+    <style name="BaseTheme" parent="@android:style/Theme.Holo">
+        <item name="android:actionBarStyle">@color/navy_blue</item>
+    </style>
+
+    <!--style name="MyActionBarStyle" parent="@android:style/Widget.Holo.ActionBar">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:windowBackground">@color/white_stain</item>
+    </style-->
+
+    <!-- Light theme -->
+     <style name="AppTheme_Light" parent="BaseTheme">
+        <item name="android:background">@color/white_stain</item>
+        <!--item name="android:windowBackground">@color/white_stain</item-->
+      <item name="android:textColor">@color/black</item>
+     <item name="android:textColorPrimary">@color/black</item>
+    </style>
+
+    <!-- Dark theme -->
+    <style name="AppTheme_Dark" parent="BaseTheme">
+        <item name="android:background">#111111</item>
+        <item name="android:windowBackground">#111111</item>
+        <item name="android:textColor">@color/white_stain</item>
+       <item name="android:textColorPrimary">@color/white_stain</item>
+
+    </style>
+
+    <!-- Date picker dialog theme -->
+    <style name="MyDatePickerDialogTheme" parent="android:style/Widget.Holo.ActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:textColor">@color/white_stain</item>
+       <item name="android:textColorPrimary">@color/white_stain</item>
+    </style>
+</resources>

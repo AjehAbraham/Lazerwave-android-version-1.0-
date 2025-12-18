@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+          >
+ <LinearLayout
+    android:id="@+id/keypad_linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:visibility="gone"  
+    >
+  </LinearLayout>
+  <include layout="@layout/checkout_main" />
+  <include layout="@layout/loader_main"/>
+         
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="4"   
+       android:text="Data purchase"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold" 
+                 
+/>
+   <TextView
+       android:id="@+id/history"      
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:text="View History"        
+       android:textSize="15sp"
+       android:layout_weight="4"      
+       android:textStyle="bold" 
+       android:layout_gravity="right"
+       android:gravity="right"
+                 
+/>   
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>
+    
+         <TextView 
+                android:id="@+id/info"
+                 android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                 android:text="Earn cashback when you purchase airtime above ₦50.we've got you covered! 😎"
+                 android:ellipsize="marquee"
+                  android:marqueeRepeatLimit="marquee_forever"
+                 android:focusable="true"
+                 android:focusableInTouchMode="true"
+                 android:scrollHorizontally="true"
+                 android:singleLine="true"
+                 android:textSize="13sp" 
+                 android:textColor="@color/orange"
+                 android:padding="8dp"
+                 android:layout_marginTop="8dp"
+                  />
+  
+               
+            
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+    >
+        <Spinner 
+         android:id="@+id/spinner"    
+         android:layout_width="0dp"  
+         android:layout_height="wrap_content" 
+         android:layout_weight="1.2"            
+         android:layout_marginTop="10dp"
+         android:background="@null" 
+           
+/>         
+    <EditText
+        android:id="@+id/phone_number_edit_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:maxLength="11"
+        android:layout_weight="2" 
+        android:hint="090X XXXX XXX"
+        android:digits="0123456789"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"
+        android:singleLine="true"
+        android:background="@drawable/edit_text"
+        />
+        <ImageView 
+         android:id="@+id/pick_contact_button"
+         android:layout_width="40dp" 
+         android:layout_height="40dp"
+         android:src="@drawable/user_logo"
+         android:layout_marginTop="12dp"
+         android:gravity="right"
+/>          
+    </LinearLayout>     
+        
+        <LinearLayout
+        android:id="@+id/listLayout"    
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+    >      
+
+        <ListView
+    android:id="@+id/listView"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_marginTop="0dp"
+    android:visibility="gone" 
+    android:elevation="20dp"          
+    android:layout_marginLeft="15dp"
+    android:layout_marginRight="15dp"
+    android:padding="0dp"
+/>
+</LinearLayout> 
+    
+    <TextView 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Top-up Options"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:gravity="left"
+        android:visibility="gone"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="5dp"
+        />
+    
+    
+  <LinearLayout
+        android:id="@+id/plan_layout"    
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="15dp"
+    >
+<TextView 
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:text="All"
+        android:textColor="@color/rgb_red"
+        android:layout_marginRight="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginBottom="8dp"
+        />
+  <TextView 
+        android:id="@+id/text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/rgb_red"
+        android:text="Daily"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="8dp"
+        />
+  <TextView 
+        android:id="@+id/text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/rgb_red"
+        android:text="Weekly"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="8dp"
+        />           
+  <TextView 
+        android:id="@+id/text3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/rgb_red"
+        android:text="Monthly"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="8dp"
+        />            
+  </LinearLayout>              
+ <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:id="@+id/MasterLayout"  
+        >
+    
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    >
+      <TextView 
+        android:id="@+id/error_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:gravity="left"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="8dp"
+        />      
+  <LinearLayout
+        android:id="@+id/Parent_layout"    
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="10dp"
+    >   
+
+  </LinearLayout>  
+    </LinearLayout>
+ </ScrollView>     
+    
+</LinearLayout>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white_stain"
+    >
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"> 
+         
+         
+        <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+       >
+            
+            
+            <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical" 
+    android:padding="5dp"             
+    android:background="@drawable/gradient"        
+    android:textColor="@color/white_stain" 
+                    
+                >
+                 <ImageView
+           android:id="@+id/close_page"                 
+           android:layout_width="wrap_content"
+           android:layout_height="35dp"
+           android:src="@drawable/close_logo"
+           android:gravity="right" 
+           android:layout_gravity="right"
+           android:layout_marginRight="2dp"                 
+                      
+                      />
+                <TextView
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Hello AJEH👋!"          
+      android:textSize="25sp" 
+      android:layout_gravity="left"
+      android:layout_marginLeft="5dp"  
+      android:textColor="@color/white_stain"
+           />
+                     <TextView
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="How can we help you?"          
+      android:textSize="20sp" 
+      android:layout_gravity="left"
+      android:layout_marginLeft="5dp"  
+      android:textColor="@color/white_stain"
+           />                  
+                 
+                 <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"  
+    android:layout_marginBottom="5dp"                          
+                      > 
+                 
+                 <TextView
+     android:layout_width="65dp"
+     android:layout_height="65dp"
+     android:gravity="center"                      
+     android:text="J"  
+     android:layout_marginBottom="5dp" 
+     android:layout_marginTop="5dp"                      
+     android:background="@drawable/customer_circle_background"    
+                      />
+                       <TextView
+     android:layout_width="65dp"
+     android:layout_height="65dp"
+     android:gravity="center"                      
+     android:text="K"  
+     android:layout_marginBottom="5dp" 
+     android:layout_marginTop="5dp"                      
+     android:background="@drawable/customer_circle_background"    
+                      />     
+                 <TextView
+     android:layout_width="65dp"
+     android:layout_height="65dp"
+     android:gravity="center"                      
+     android:text="L"  
+     android:layout_marginBottom="5dp" 
+     android:layout_marginTop="5dp"                      
+     android:background="@drawable/customer_circle_background"    
+                      />
+            </LinearLayout>   
+             
+                       
+         
+             <TextView   
+     android:id="@+id/start_convo"                  
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Messages"
+     android:textColor="@color/black"                   
+     android:drawableRight="@drawable/message_logo"             
+     android:background="@color/light_white"             
+     android:elevation="10dp"
+     android:padding="10dp"            
+     android:layout_marginTop="-5dp"
+     android:layout_marginRight="6dp"  
+     android:layout_marginLeft="6dp"                   
+     android:textStyle="bold"             
+/>   
+             <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+     android:layout_marginRight="8dp"  
+     android:layout_marginLeft="8dp"                    
+            
+/>          
+    <TextView   
+     android:id="@+id/help_info"                  
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Help"
+     android:textColor="@color/black"          
+     android:drawableRight="@drawable/info_logo"             
+     android:background="@color/light_white"             
+     android:elevation="10dp"
+     android:padding="10dp"            
+     android:layout_marginTop="0dp"
+     android:layout_marginBottom="50dp"
+     android:textStyle="bold"  
+     android:layout_marginRight="6dp"  
+     android:layout_marginLeft="6dp"                
+/>
+                       
+     <LinearLayout
+    android:id="@+id/open_chat_btn"              
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"  
+    android:elevation="10dp"
+    android:padding="15dp"   
+    android:background="@color/white_stain"
+    android:layout_marginRight="5dp"  
+    android:layout_marginLeft="5dp"              
+                >
+             <TextView
+     android:id="@+id/chat_btn"                     
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Send us a message"
+     android:textColor="@color/black"                   
+      android:textStyle="bold"   
+     android:drawableRight="@drawable/chat_logo"
+     android:layout_marginBottom="5dp"                                    
+     android:layout_marginRight="6dp"  
+     android:layout_marginLeft="6dp"                   
+/>
+             <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="2dp" 
+      android:background="@color/light_white"
+     android:layout_marginRight="5dp"  
+     android:layout_marginLeft="5dp"                    
+            
+/>       
+                <TextView
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Back in 1 hour"
+     android:textColor="@color/navy_blue"                   
+     android:textStyle="bold"   
+     android:layout_marginTop="2dp"                                                    
+     android:layout_marginBottom="5dp"                                    
+     android:layout_marginRight="6dp"  
+     android:layout_marginLeft="6dp"                   
+/>
+     </LinearLayout>          
+                       
+                       
+     </LinearLayout>         
+                   
+       <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"  
+    android:layout_marginBottom="3dp"
+    android:layout_marginTop="150dp"                  
+                      >     
+                  <TextView
+     android:layout_width="50dp"
+     android:layout_height="50dp"
+     android:text="L"
+     android:textColor="@color/navy_blue"                   
+     android:textSize="12sp"                          
+     android:elevation="10dp"
+     android:padding="10dp"     
+     android:gravity="center"    
+     android:layout_gravity="left"                             
+     android:layout_marginBottom="1dp"                                    
+     android:layout_marginRight="2dp"  
+     android:layout_marginLeft="3dp"                   
+     android:background="@drawable/customer_circle_background"                        
+/>                           
+                    <TextView    
+     android:id="@+id/chat_btn"                        
+     android:layout_width="0dp"
+     android:layout_height="wrap_content"
+     android:layout_weight="0.5"                           
+     android:text="Hello,i've review your complaint and i discovered that..."
+     android:textColor="@color/white_stain"                   
+     android:background="@drawable/rounded_container"
+     android:textSize="12sp"                          
+     android:elevation="10dp"
+     android:padding="10dp"             
+     android:layout_marginBottom="2dp"                                    
+     android:layout_marginRight="6dp"  
+     android:layout_marginLeft="6dp"                   
+/>           
+     </LinearLayout>                 
+                  
+                  
+                     <LinearLayout
+    android:id="@+id/chat_bubble"                             
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:orientation="horizontal"  
+    android:layout_marginBottom="5dp" 
+    android:layout_marginTop="1dp" 
+    android:layout_gravity="right"   
+    android:layout_marginRight="5dp"                                
+    android:background="@drawable/circle_background"
+                      > 
+                 
+                 <ImageView
+     android:id="@+id/chat_bubble_image"                         
+     android:layout_width="40dp"
+     android:layout_height="40dp"
+     android:gravity="center"
+      android:layout_gravity="center"                      
+     android:src="@drawable/chat_bubble"  
+     android:layout_marginBottom="5dp" 
+     android:layout_marginTop="5dp" 
+     android:layout_marginLeft="9dp"                             
+             />
+                                
+       </LinearLayout>              
+             
+                   
+        </LinearLayout>
+    </ScrollView>
+     
+</LinearLayout>

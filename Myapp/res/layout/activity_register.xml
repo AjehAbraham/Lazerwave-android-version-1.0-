@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:orientation="vertical"
+    android:id="@+id/rootView"
+    >
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/ic_launcher"
+        android:gravity="center"
+        android:layout_gravity="center"
+        />
+
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create account"
+        android:textSize="20sp"
+        android:layout_marginTop="5dp"
+        android:gravity="center_horizontal"
+        android:layout_marginLeft="5dp"
+        />
+    
+        <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/error_message"
+        android:textSize="15sp"
+        android:textColor="@color/rgb_red"     
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        />
+    
+    <!--Adding lable-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textSize="15sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        />
+    <EditText 
+        android:id="@+id/emailEditText" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" 
+        android:inputType="textEmailAddress|textNoSuggestions"
+        android:importantForAutofill="no"
+        android:autofillHints=""
+        android:hint="enter your email"
+        android:textColor="@color/navy_blue"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="12dp"
+        android:textSize="15sp"
+        android:padding="10dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/edit_text"
+        />
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create password"
+        android:textSize="15sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        />
+    
+    <EditText 
+        android:id="@+id/passwordEditText" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" 
+        android:inputType="textPassword|textNoSuggestions"
+        android:importantForAutofill="no"
+        android:autofillHints=""
+        android:hint="Password"
+        android:textSize="15sp"
+        android:textColor="@color/home_page"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:padding="10dp"
+        android:background="@drawable/edit_text"
+        />
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Re-enter password"
+        android:textSize="15sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        />
+    
+    <EditText 
+        android:id="@+id/rePasswordEditText" 
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" 
+        android:inputType="textPassword|textNoSuggestions"
+        android:autofillHints=""
+        android:hint="Re-enter password"
+        android:textSize="15sp"
+        android:textColor="@color/home_page"
+        android:importantForAutofill="no"
+        android:textColorHint="#AAAAAA"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        />
+        <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Country"
+        android:textSize="15sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="5dp"
+        />
+    <Spinner 
+         android:id="@+id/spinner"    
+         android:layout_width="match_parent"  
+         android:layout_height="wrap_content" 
+         android:layout_marginLeft="5dp"
+         android:layout_marginRight="5dp"                
+         android:layout_marginTop="5dp"
+         android:background="@drawable/edit_text"/>    
+    
+    <Button 
+        android:id="@+id/submitButton" 
+        android:layout_width="match_parent" 
+        android:layout_height="wrap_content" 
+        android:text="Submit"
+        android:textColor="@color/white_stain"
+        android:layout_marginTop="24dp"
+        android:padding="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:background="@drawable/rounded_button"
+     
+        />
+    
+    
+    <!--BACK TO LOGIN TEXTVIEW AND BUTTON -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Already have an account?"
+        android:textSize="15sp"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="5dp"
+        />
+    <Button 
+        android:id="@+id/btn_back_to_login" 
+        android:layout_width="match_parent" 
+        android:layout_height="wrap_content" 
+        android:text="Back to login"
+        android:textColor="@color/white_stain"
+        android:layout_marginTop="24dp"
+        android:padding="10dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:textSize="12sp"
+        android:background="@drawable/edit_text_background"
+        />
+    
+</LinearLayout>

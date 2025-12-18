@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"                                      
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/AllLayoutLinearLayout"
+  >
+
+        
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:elevation="10dp"
+    android:padding="10dp"    
+  >
+  
+  <ImageView
+    android:id="@+id/close_page"
+    android:layout_width="0dp"
+    android:layout_height="30dp"
+    android:layout_weight="1"
+    android:src="@drawable/back_logo"
+    android:layout_marginLeft="2dp"
+   />
+    
+        <TextView 
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="8"   
+       android:text="Card Application"        
+       android:textSize="18sp"
+       android:layout_marginLeft="12dp"
+       android:textStyle="bold"
+/>
+ </LinearLayout>
+  <View 
+      android:layout_width="match_parent"                  
+      android:layout_height="1dp" 
+      android:background="@color/light_white"
+      android:layout_marginLeft="3dp" 
+      android:layout_marginRight="3dp"
+      android:layout_marginBottom="5dp"
+/>   
+  
+  
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            >
+    <TextView 
+       android:id="@+id/virtual_btn"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Virtual Card"        
+       android:textSize="15sp"
+       android:gravity="center"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:textStyle="bold"
+/>
+        
+         <TextView
+       android:id="@+id/physical_btn"   
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Physical Card"        
+       android:textSize="15sp"
+       android:gravity="center"    
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:textStyle="bold"
+/>   
+      </LinearLayout>    
+        
+        
+         <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            >
+           <View
+           android:id="@+id/virtual_view"   
+           android:layout_width="0dp"
+           android:layout_height="3dp"
+           android:layout_weight="0.5"
+           android:layout_gravity="left"
+           android:gravity="left"  
+           android:layout_marginLeft="5dp"
+           android:layout_marginRight="15dp"
+           android:background="@color/navy_blue"              
+             />
+           
+              <View
+           android:id="@+id/physical_view"      
+           android:layout_width="0dp"
+           android:layout_height="3dp"
+           android:layout_weight="0.5"      
+           android:layout_gravity="right"  
+           android:gravity="right"     
+           android:layout_marginLeft="15dp"
+           android:layout_marginRight="5dp"
+           android:background="@color/navy_blue"              
+             />
+           
+         </LinearLayout>           
+          
+          <!--VIRTUAL CARD -->
+      <LinearLayout
+            android:id="@+id/virtual_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            >
+          
+          
+     <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp" 
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="5dp"
+            android:elevation="10dp"
+            android:padding="10dp"
+            >     
+   <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Personal information"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold"
+/>    
+       
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+             >  
+     <TextView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Surname"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       
+/>     
+<TextView 
+       android:id="@+id/Surname"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=""        
+       android:textSize="15sp"
+       android:textStyle="bold"
+       android:gravity="right" 
+       android:layout_gravity="right"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+/>             
+      </LinearLayout>     
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp">  
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Last Name"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+/>     
+<TextView 
+       android:id="@+id/Lname"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=""        
+       android:textSize="15sp"
+       android:gravity="right" 
+       android:layout_gravity="right"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       android:textStyle="bold"                  
+/>             
+      </LinearLayout>   
+       
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            >  
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="First Name"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       
+/>     
+<TextView 
+       android:id="@+id/Fname"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=""        
+       android:textSize="15sp"
+       android:gravity="right" 
+       android:layout_gravity="right"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       android:textStyle="bold"                  
+/>             
+      </LinearLayout>  
+       
+       <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+             >  
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Date of Birth"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       
+/>     
+<TextView 
+       android:id="@+id/Dob"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=""        
+       android:textSize="15sp"
+       android:layout_gravity="right"
+       android:gravity="right" 
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       android:textStyle="bold"                
+/>             
+      </LinearLayout>  
+       
+       <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+ >  
+     <TextView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Gender"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       
+                        
+/>     
+<TextView 
+       android:id="@+id/Gender"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=""  
+       android:layout_gravity="right"
+       android:gravity="right"  
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"  
+       android:textStyle="bold"                 
+/>             
+      </LinearLayout>  
+       
+              </LinearLayout>
+            
+          
+     <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp" 
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="5dp"
+            android:elevation="10dp"
+            android:padding="10dp">     
+   <TextView 
+       android:id="@+id/Tier1Text"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Transaction limit(Tier 1)"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold" 
+     
+/>    
+       
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="You can customize limit in card management "        
+       android:textSize="15sp"
+       android:padding="3dp"
+       android:gravity="center"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="10dp"
+       android:layout_marginBottom="10dp"
+       android:textColor="@color/white_stain"  
+       android:background="@drawable/rounded_container"       
+/>      
+       
+       <TextView 
+       android:id="@+id/Tier"  
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Daily transaction limit ₦10,000"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold"                  
+/>    
+     </LinearLayout>     
+          
+          
+     <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp" 
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="5dp"
+            android:elevation="10dp"
+            android:padding="10dp"     
+   >     
+   <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="FEE and Charges"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold"
+/>    
+       
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+  >  
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Insurance fee"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+/>     
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=" ₦1,000 "        
+       android:textSize="15sp"
+       android:gravity="right" 
+       android:layout_gravity="right"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       android:textStyle="bold"                  
+/>             
+      </LinearLayout>     
+      <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+  >  
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text="Maintaince fee"        
+       android:textSize="15sp"
+       android:layout_gravity="left"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+/>     
+<TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_weight="3"   
+       android:text=" ₦0.00 "        
+       android:textSize="15sp"
+       android:gravity="right" 
+       android:layout_gravity="right"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginTop="10dp"
+       android:layout_marginBottom="10dp"
+       android:textStyle="bold"  
+/>             
+      </LinearLayout>   
+            
+     </LinearLayout>   
+          
+               <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+ >
+          <CheckBox
+              android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_marginBottom="1dp"
+       />    
+                 
+      <TextView 
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:text="I agree to the Terms and Conditions"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="5dp"
+       android:layout_marginBottom="1dp"
+       android:textStyle="bold"   
+/>                       
+               </LinearLayout>
+      <Button
+                android:id="@+id/applyVirtual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Confirm and apply "
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:textSize="15sp"
+                android:background="@color/navy_blue" />
+
+          
+        
+      </LinearLayout>
+          <!-- END OF PHYSICAL CARD-->
+          
+          <!-- PHYSICAL CARD FORM -->        
+          
+          <LinearLayout
+            android:id="@+id/physical_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            >
+            
+       <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Please enter your actual address,as card will be delivered to this address."        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="8dp" 
+       android:padding="5dp" 
+       android:layout_marginTop="15dp"
+       android:textColor="@color/white_stain"   
+       android:background="@drawable/rounded_container"  
+    />         
+             <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="State"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold" 
+               
+    />
+    <EditText
+        android:id="@+id/state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"        
+        android:inputType="text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:textColor="@color/white_stain"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/edit_text_background"
+        />             
+         <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+    >  
+        <ListView
+    android:id="@+id/listView"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_marginTop="1dp"
+    android:entries="@array/state"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:padding="0dp"
+    android:elevation="20dp"       
+      
+/>
+
+      </LinearLayout>  
+      <TextView 
+        android:id="@+id/lgaErrorMessage"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:visibility="gone"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textColor="@color/rgb_red"
+    />          
+ <LinearLayout
+         android:id="@+id/lgaLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="0dp"
+        android:visibility="gone"  
+    >              
+  <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="LGA"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold"
+    />
+            
+   <EditText
+        android:id="@+id/lga"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"        
+        android:inputType="text"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:layout_marginBottom="1dp"
+        android:textColor="@color/white_stain"
+        android:background="@drawable/edit_text_background"
+        />        
+            
+      <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp"
+    >      
+
+        <ListView
+    android:id="@+id/listViewLGA"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:layout_marginTop="1dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:padding="0dp"
+   android:elevation="20dp"        
+      
+/>
+
+      </LinearLayout>  
+ </LinearLayout>
+   
+                
+      <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="House Address"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold" 
+        
+    />            
+            
+        <EditText
+        android:id="@+id/Addr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"        
+        android:inputType="textMultiLine"
+        android:hint="your actual address for card delivery"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"
+        android:minLines="5"
+        android:gravity="top"
+        android:textColor="@color/white_stain"   
+        android:background="@drawable/edit_text_background"
+        /> 
+            
+      <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Phone number"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold" 
+                         
+    />            
+            
+        <EditText
+        android:id="@+id/Tel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"        
+        android:inputType="number"
+        android:hint="090 XXX XXX XX"
+        android:textColor="@color/white_stain"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"
+        android:digits="0123456789"
+        android:maxLength="14"  
+        android:enabled="false"          
+        android:background="@drawable/edit_text_background"
+        />        
+            
+     <TextView 
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Phone Number 2(Optional)"
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginRight="5dp"
+       android:layout_marginBottom="5dp" 
+       android:textStyle="bold"
+    />            
+            
+        <EditText
+        android:id="@+id/TelOptional"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"        
+        android:inputType="number"
+        android:hint="090 XXX XXX XX"
+        android:textColor="@color/white_stain"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"
+        android:digits="0123456789"
+        android:maxLength="11"   
+        android:background="@drawable/edit_text_background"
+        />        
+                   
+            
+                 <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp">
+          <CheckBox
+              android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_marginBottom="1dp"
+       />    
+                 
+      <TextView 
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:text="I agree to the Terms and Conditions"        
+       android:textSize="15sp"
+       android:layout_marginLeft="5dp"
+       android:layout_marginTop="5dp"
+       android:layout_marginBottom="1dp"
+       android:textStyle="bold"   
+/>                       
+               </LinearLayout>
+      <Button
+                android:id="@+id/applyPhysical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Next "
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:textSize="15sp"
+                android:background="@color/navy_blue" />
+            
+          </LinearLayout>     
+          
+          
+          
+        </LinearLayout>
+    </ScrollView>
+    
+  
+<include layout ="@layout/loader_main" />
+    
+        
+  </LinearLayout>
